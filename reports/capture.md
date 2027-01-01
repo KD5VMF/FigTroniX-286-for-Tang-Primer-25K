@@ -16,4 +16,4 @@ The release manifest covers only the distributed binary. The two acquisition fil
 
 ## Prepublication review
 
-The payload consists of the raw image, its manifest, project documentation and a Linux integrity checker. No vendor tools, external manuals or recovered source trees are bundled. Text-pattern checks found no identifiable credentials or explicit third-party license notices in the image. Encoded or compressed data can conceal content. Embedded core and BIOS rights have not been established. Keep access private pending provenance review.
+The payload consists of the raw image, its manifest, project documentation and a Linux integrity checker. No vendor tools, external manuals or recovered source trees are bundled. Text-pattern checks found no identifiable credentials or explicit third-party license notices in the image. Encoded or compressed data can conceal content. Embedded core and BIOS rights have not been established. Public availability does not resolve those rights.

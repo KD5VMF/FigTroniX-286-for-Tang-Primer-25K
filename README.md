@@ -1,4 +1,4 @@
-# FigTroniX 286
+# FigTroniX 286 for Tang Primer 25K
 
 **Firmware preservation • Tang Primer 25K • v1.0.0-GOLD**
 
@@ -37,4 +37,4 @@ Expected output is `FigTroniX-286-GOLD.bin: OK`. The [image](firmware/FigTroniX-
 
 ## Handling
 
-Keep this archive private. No license has been applied. Ownership and redistribution rights for any embedded third-party IP or ROMs remain unresolved. Review provenance before sharing outside the authorized account.
+No license has been applied. Ownership and redistribution rights for any embedded third-party IP or ROMs remain unresolved. Public access does not grant permission to reuse or redistribute the firmware.

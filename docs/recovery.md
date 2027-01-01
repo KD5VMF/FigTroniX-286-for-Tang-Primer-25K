@@ -2,17 +2,17 @@
 
 ## Install the archive on Linux
 
-Use a private directory on a trusted machine. Install Git, Bash, GNU coreutils and diffutils through your distribution. For a checkout, authenticate with GitHub CLI, then use the repository’s **Code** menu to copy its HTTPS URL.
+Use a clean directory on a trusted machine. Install Git, Bash, GNU coreutils and diffutils through your distribution. Clone the public repository with Git.
 
 ```bash
 umask 077
-gh repo clone OWNER/FigTroniX-286
+git clone https://github.com/KD5VMF/FigTroniX-286
 cd FigTroniX-286
 git switch --detach v1.0.0-GOLD
 ./scripts/verify.sh
 ```
 
-Replace `OWNER` with the GitHub account name before running the commands. Alternatively, download both release assets into an empty directory. From that directory run `sha256sum --check --strict SHA256SUMS` and compare the manifest with the digest in the [capture report](../reports/capture.md). With a checkout available, run `./scripts/verify.sh /path/to/downloads` from its root for both checks.
+Alternatively, download both release assets into an empty directory. From that directory run `sha256sum --check --strict SHA256SUMS` and compare the manifest with the digest in the [capture report](../reports/capture.md). With a checkout available, run `./scripts/verify.sh /path/to/downloads` from its root for both checks.
 
 ## Operate without disturbing the board
 
