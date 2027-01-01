@@ -23,6 +23,12 @@ Use the same PMOD layout as **SNESTang**. With the dock powered off, match the m
 
 Use the [SNESTang guide](https://github.com/nand2mario/snestang/blob/main/doc/installation.md) for physical placement only. Skip its firmware programming steps. FigTroniX 286 peripheral support, including controller input, remains unverified.
 
+## DOS622.VHD and MS-DOS 6.22
+
+For the DOS setup, supply your own bootable MS-DOS 6.22 virtual hard disk named `DOS622.VHD`. The GOLD release assets are the FPGA flash backup and its checksum manifest. You do not need a VHD to verify GOLD.
+
+See [DOS disk preparation](docs/recovery.md#dos-disk-preparation) for the preflight checks and open compatibility questions.
+
 ## Verify in under a minute
 
 From a Linux checkout, run the following command. It reads local files only.
@@ -47,6 +53,6 @@ Expected output is `FigTroniX-286-GOLD.bin: OK`. The [image](firmware/FigTroniX-
 - [Hardware report](reports/hardware.md) and [capture report](reports/capture.md) record the evidence behind GOLD.
 - [Changelog](CHANGELOG.md) tracks preservation releases.
 
-## Handling
+## License
 
-No license has been applied. Ownership and redistribution rights for any embedded third-party IP or ROMs remain unresolved. Public access does not grant permission to reuse or redistribute the firmware.
+The [MIT License](LICENSE) covers original FigTroniX 286 contributions, including the documentation and Linux verification script. The recovered GOLD binary is excluded because its embedded IP and ROM provenance remain unresolved. Third-party materials, including MS-DOS, retain their own terms.

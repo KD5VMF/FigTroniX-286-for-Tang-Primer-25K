@@ -14,6 +14,14 @@ git switch --detach v1.0.0-GOLD
 
 Alternatively, download both release assets into an empty directory. From that directory run `sha256sum --check --strict SHA256SUMS` and compare the manifest with the digest in the [capture report](../reports/capture.md). With a checkout available, run `./scripts/verify.sh /path/to/downloads` from its root for both checks.
 
+## DOS disk preparation
+
+1. Use a working copy of a bootable MS-DOS 6.22 virtual hard disk made from your own licensed media. Keep the master image backed up separately.
+2. Use the filename `DOS622.VHD`. Check for hidden or doubled extensions such as `DOS622.VHD.vhd`. Renaming a ZIP, ISO or the GOLD binary does not create a bootable VHD.
+3. If available, test the copy in a compatible virtual machine. Reaching a DOS prompt and running `VER` checks the guest installation. It does not confirm compatibility with this FPGA.
+
+**Still unverified on GOLD** — automatic filename lookup, microSD filesystem and directory, fixed versus dynamic VHD support, disk geometry and size limits. Preserve any known-working card layout. Do not reformat a card based on assumptions. The GOLD checksum covers only the SPI NOR image.
+
 ## Operate without disturbing the board
 
 No device connection is required to use this archive. Leave a running board powered and its connections unchanged. Record any existing display, indicator or boot messages and the attached modules. A JTAG response alone cannot confirm BIOS execution. No validated startup sequence, keyboard mapping, display cable or boot medium has been identified.
