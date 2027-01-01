@@ -11,6 +11,18 @@ FigTroniX 286 preserves a complete SPI NOR image recovered from a Tang Primer 25
 | Integrity | Both reads and the GOLD copy match |
 | Runtime | CPU, BIOS, RAM, video, storage and boot remain unverified |
 
+## Tang Primer 25K PMOD setup
+
+Use the same PMOD layout as **SNESTang**. With the dock powered off, match the module orientation in the [Tang Primer 25K setup photo](https://github.com/nand2mario/snestang/blob/main/doc/images/primer25k_setup.jpg).
+
+| Dock position | SNESTang module |
+| --- | --- |
+| Closest to USB-A | Tang DVI (HDMI output) |
+| Middle | Controller PMOD (DS2 or SNES) |
+| Opposite end | TF-Card (microSD) |
+
+Use the [SNESTang guide](https://github.com/nand2mario/snestang/blob/main/doc/installation.md) for physical placement only. Skip its firmware programming steps. FigTroniX 286 peripheral support, including controller input, remains unverified.
+
 ## Verify in under a minute
 
 From a Linux checkout, run the following command. It reads local files only.
