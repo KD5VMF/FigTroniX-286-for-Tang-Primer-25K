@@ -6,8 +6,8 @@ Use a clean directory on a trusted machine. Install Git, Bash, GNU coreutils and
 
 ```bash
 umask 077
-git clone https://github.com/KD5VMF/FigTroniX-286
-cd FigTroniX-286
+git clone https://github.com/KD5VMF/FigTroniX-286-for-Tang-Primer-25K
+cd FigTroniX-286-for-Tang-Primer-25K
 git switch --detach v1.0.0-GOLD
 ./scripts/verify.sh
 ```
