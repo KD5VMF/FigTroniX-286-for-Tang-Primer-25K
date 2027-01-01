@@ -16,15 +16,20 @@ Alternatively, download both release assets into an empty directory. From that d
 
 ## DOS disk preparation
 
-1. Use a working copy of a bootable MS-DOS 6.22 virtual hard disk made from your own licensed media. Keep the master image backed up separately.
-2. Use the filename `DOS622.VHD`. Check for hidden or doubled extensions such as `DOS622.VHD.vhd`. Renaming a ZIP, ISO or the GOLD binary does not create a bootable VHD.
-3. If available, test the copy in a compatible virtual machine. Reaching a DOS prompt and running `VER` checks the guest installation. It does not confirm compatibility with this FPGA.
+The board owner reports that this configuration works. The recovery session did not independently test DOS boot.
 
-**Still unverified on GOLD** — automatic filename lookup, microSD filesystem and directory, fixed versus dynamic VHD support, disk geometry and size limits. Preserve any known-working card layout. Do not reformat a card based on assumptions. The GOLD checksum covers only the SPI NOR image.
+1. Use a **2,048 MB (2 GB) SD card** formatted as **FAT16**. Back up existing files before formatting. Skip formatting if the card is already FAT16.
+2. Prepare a **DOS-bootable VHD** using your own licensed media. The virtual disk itself must boot DOS. Copying DOS files into an otherwise blank image is insufficient.
+3. Name the image exactly `DOS622.VHD`. Check for hidden extensions such as `DOS622.VHD.vhd`.
+4. Copy the VHD as a single file onto the card, preserving the FAT16 filesystem. Safely eject the card.
+
+If boot fails, check the filename and card format first. Test a working copy of the VHD in a compatible virtual machine to confirm it reaches a DOS prompt. The GOLD checksum covers only the SPI NOR image.
+
+The owner did not specify a folder, VHD capacity or fixed versus dynamic allocation. The reported card capacity does not set the VHD size.
 
 ## Operate without disturbing the board
 
-No device connection is required to use this archive. Leave a running board powered and its connections unchanged. Record any existing display, indicator or boot messages and the attached modules. A JTAG response alone cannot confirm BIOS execution. No validated startup sequence, keyboard mapping, display cable or boot medium has been identified.
+No device connection is required to use this archive. Leave a running board powered and its connections unchanged. Record any existing display, indicator or boot messages and the attached modules. A JTAG response alone cannot confirm BIOS execution. No validated startup sequence, keyboard mapping, or display cable has been identified.
 
 ## Recover a damaged local copy
 

@@ -9,7 +9,7 @@ FigTroniX 286 preserves a complete SPI NOR image recovered from a Tang Primer 25
 | JTAG | Gowin GW5A-25 · IDCODE `0x0001281B` |
 | SPI NOR | JEDEC `0B 40 17` · 8,388,608 bytes |
 | Integrity | Both reads and the GOLD copy match |
-| Runtime | CPU, BIOS, RAM, video, storage and boot remain unverified |
+| Runtime | Owner reports a working DOS setup. Independent boot and peripheral tests are pending. |
 
 ## Tang Primer 25K PMOD setup
 
@@ -25,9 +25,17 @@ Use the [SNESTang guide](https://github.com/nand2mario/snestang/blob/main/doc/in
 
 ## DOS622.VHD and MS-DOS 6.22
 
-For the DOS setup, supply your own bootable MS-DOS 6.22 virtual hard disk named `DOS622.VHD`. The GOLD release assets are the FPGA flash backup and its checksum manifest. You do not need a VHD to verify GOLD.
+The board owner reports the following working setup.
 
-See [DOS disk preparation](docs/recovery.md#dos-disk-preparation) for the preflight checks and open compatibility questions.
+| Item | Requirement |
+| --- | --- |
+| SD card | 2,048 MB (2 GB), formatted as **FAT16** |
+| Disk image | A **DOS-bootable VHD** |
+| Exact filename | `DOS622.VHD` |
+
+Copy the VHD onto the FAT16 card as a file. The 2,048 MB figure refers to the card capacity. No specific VHD size was reported.
+
+Supply your own licensed DOS image. The [GOLD release](https://github.com/KD5VMF/FigTroniX-286-for-Tang-Primer-25K/releases/tag/v1.0.0-GOLD) includes the flash backup and checksum manifest only. See [DOS disk preparation](docs/recovery.md#dos-disk-preparation) for setup checks.
 
 ## Verify in under a minute
 

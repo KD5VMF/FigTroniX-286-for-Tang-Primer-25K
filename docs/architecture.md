@@ -25,7 +25,7 @@ The [Intel 80286 programmer’s reference](https://bitsavers.trailing-edge.com/c
 | CPU | Core identity, clock, instruction coverage and protected mode | Design records or controlled instruction and mode tests |
 | Memory | RAM population, bus timing, address decoding and usable size | Module markings, memory map and safe diagnostics on a separate test system |
 | Video | Connector routing, electrical levels, text or graphics modes | Pin constraints and measured output timing before attaching a display |
-| Storage | Controller, media, filesystem and boot support | Wiring records and a boot trace using expendable media |
+| Storage | Controller implementation and compatibility beyond the [owner-reported FAT16 setup](recovery.md#dos-disk-preparation) | Wiring records and a boot trace using expendable media |
 | BIOS | ROM location, vendor, version and POST behavior | Lawfully obtained ROM reference, hash or captured boot diagnostics |
 
 These are proposed checks. No peripheral pinout, disk format or BIOS image is inferred from the project name.
